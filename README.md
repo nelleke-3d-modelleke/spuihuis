@@ -1,5 +1,9 @@
 # Het Spuihuis, Spui 1, Bergen op Zoom - FreeCAD
 
+<a href="https://nelleke-3d-modelleke.github.io/spuihuis/"><img src="https://raw.githubusercontent.com/nelleke-3d-modelleke/.github/main/profile/beeld/logo.png" align="right" width="130" alt="Nelleke 3D Modelleke"></a>
+
+**[Vlieg rond dit model in je browser](https://nelleke-3d-modelleke.github.io/spuihuis/)**
+
 ![spuihuis](renders/plein.png)
 
 
@@ -31,4 +35,5 @@ Uitgezonderd zijn gegevens van anderen, die hun eigen voorwaarden houden: hoogte
 
 De foto's in `referentie/` zijn niet opgenomen, omdat de rechten bij de makers liggen. Herkomst en licentie van de Commons-foto's staan in `referentie/commons.json`.
 
-De scripts zijn geschreven voor een map `~/Programming/spuihuis` en een eigen Blender-omgeving in `~/.cache/klussen-render`; pas die paden zo nodig aan.
+## Bijwerken
+Het FreeCAD-bestand in `model/` is de bron. Na een push leest GitHub het opnieuw in en werkt het de [pagina op de site](https://nelleke-3d-modelleke.github.io/spuihuis/) bij, met de 3D-weergave. De beelden in `renders/` maak je zelf opnieuw met de [tooling](https://github.com/nelleke-3d-modelleke/tooling) (`scene`, daarna `render` of `renders`); FreeCAD en Blender zitten daarin. Let op: `bouw` maakt het model opnieuw uit de scripts en overschrijft wijzigingen die met de hand in FreeCAD zijn gedaan.
